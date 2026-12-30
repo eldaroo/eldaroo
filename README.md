@@ -12,7 +12,7 @@ They handle the clear cases and stop when they aren't sure.
 **Code you can read**
 
 - [ledger-mcp-evals](https://github.com/eldaroo/ledger-mcp-evals): Read-only MCP server over a synthetic payments ledger, with evals.
-- [beans-ai-assistant](https://github.com/eldaroo/beans-ai-assistant): Back-office assistant that can't write anything by itself.
+- [beans-ai-assistant](https://github.com/eldaroo/beans-ai-assistant): Back-office assistant where the model proposes and the app decides what gets saved.
 - [voice-ledger](https://github.com/eldaroo/voice-ledger): The model reads the sentence, code decides the money.
 - [release-closure](https://github.com/eldaroo/release-closure): Turns a failed build into a tested draft pull request.
 
